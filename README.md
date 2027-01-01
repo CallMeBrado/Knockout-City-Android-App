@@ -61,7 +61,7 @@ Tried another device? [Tell us how it went](https://github.com/CallMeBrado/Knock
 | | |
 | --- | --- |
 | **Device** | A fast 64-bit phone or tablet with Android 12 or newer. Made for recent high-end chips, such as the Snapdragon 8 series |
-| **Memory** | 12 GB is best. 8 GB works with lower textures on the two phones tested so far |
+| **Memory** | 12 GB is best, with the lower textures. 8 GB works with them too, on the two phones tested so far. Full textures need 16 GB |
 | **Free space** | About 21 GB with lower textures, or 27 GB with full textures |
 | **Steam** | A free account and the Steam app on a phone. The game is [free on Steam](https://store.steampowered.com/app/2915930/) |
 | **Pirate Radio** | A free account, which you can make during setup. Not needed for private servers |
@@ -78,7 +78,7 @@ Tried another device? [Tell us how it went](https://github.com/CallMeBrado/Knock
 
 Use Wi-Fi, and keep your device charging.
 
-1. **Get the game.** Pick lower or full textures. Lower textures run cooler. They come from Google Drive, or from the Internet Archive if Drive doesn't answer. Everything else comes from Steam.
+1. **Get the game.** Pick lower or full textures. Lower textures run cooler, and are the right choice for devices with less than 16 GB of memory. They come from Google Drive, or from the Internet Archive if Drive doesn't answer. Everything else comes from Steam.
 2. **Sign in to Steam** by scanning the code with the scanner in the Steam app.
 3. **Wait while the game is made ready.** Your device gets warm. Keep the app open. If it stops, open the app again, and it goes on where it stopped.
 4. **Pick how it looks.** *Cool* is a good first choice.
@@ -105,6 +105,7 @@ Speeds on real devices are under [tested devices](#tested-devices). Long matches
 | Steam refuses the game | Add it to your library from its [store page](https://store.steampowered.com/app/2915930/), then try again |
 | Part of the game couldn't be made ready | Close other apps, check the free space, and try again |
 | The game closes | Open it again. If it keeps happening, [open an issue](https://github.com/CallMeBrado/Knockout-City-Android-App/issues) with your device's model |
+| The game closes while it loads | Your device may have run out of memory. On the server list, pick *Picture*, then *Change the textures*, then *Lower textures* |
 | It gets slow after a while | Your device is hot. Pick *Cool*, or set a lower frame rate limit |
 
 ## Privacy
