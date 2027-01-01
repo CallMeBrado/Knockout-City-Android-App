@@ -9,21 +9,21 @@
 ![Platform](https://img.shields.io/badge/platform-Android%2012%2B-3EC98A?style=for-the-badge&logo=android&logoColor=white)
 ![Status](https://img.shields.io/badge/status-experimental-FFC933?style=for-the-badge)
 
-[**Download**](https://github.com/CallMeBrado/Knockout-City-Android-App/releases) · [What you need](#what-you-need) · [Install](#install) · [First launch](#first-launch) · [Settings](#settings) · [Help](#help) · [Privacy](#privacy)
+[**Download**](https://github.com/CallMeBrado/Knockout-City-Android-App/releases) · [Tested devices](#tested-devices) · [What you need](#what-you-need) · [Install](#install) · [First launch](#first-launch) · [Settings](#settings) · [Help](#help) · [Privacy](#privacy)
 
 </div>
 
 ---
 
 > [!WARNING]
-> **This is an experimental release.** The whole route, from getting the game ready to a full online match, has been done on one tablet so far (Samsung Galaxy Tab S9+). Expect problems on other devices, and please [report them](https://github.com/CallMeBrado/Knockout-City-Android-App/issues).
+> **This is an experimental release.** The whole route, from getting the game ready to a full online match, has been done on one tablet so far (Samsung Galaxy Tab S9+). See the [tested devices](#tested-devices), expect problems on others, and please [report them](https://github.com/CallMeBrado/Knockout-City-Android-App/issues).
 
 > [!IMPORTANT]
 > **Anonymous logs and small pictures of the game are sent to the maintainer, and this is on by default.** The pictures can show player names and chat. [What they hold, and how to turn them off](TELEMETRY.md).
 
 ## How it works
 
-The app holds no part of the game. You get the game's files from Steam with your own account, and the app then turns your copy into one that runs on your device. That happens **once** and takes a while: 18 minutes on a Galaxy Tab S9+, and longer on slower devices. Most app updates don't need it again.
+The app holds no part of the game. You get the game's files from Steam with your own account, and the app then turns your copy into one that runs on your device. That happens **once** and takes a while: 18 minutes on a Galaxy Tab S9+ and 24 on a Galaxy S25 FE. Most app updates don't need it again.
 
 - **Online play** on the community's [Pirate Radio](https://kocity.cc) servers, or on a private server
 - **Touch controls or a controller**
@@ -40,12 +40,28 @@ The app holds no part of the game. You get the game's files from Steam with your
 
 These are the app's own start screens, with example players and servers.
 
+## Tested devices
+
+| | Galaxy Tab S9+ | Galaxy S25 FE |
+| --- | --- | --- |
+| **Chip** | Snapdragon 8 Gen 2 | Exynos 2400 |
+| **Memory** | 12 GB | 8 GB |
+| **Textures** | Lower | Lower |
+| **Getting the game ready** | 18 minutes | 24 minutes |
+| **Hottest battery while getting ready** | 26 °C | 46 °C |
+| **Hideout** | Steady 90 fps (90 limit, 540p) | Steady 60 fps (60 limit, 900p), and 75 to 90 with a 90 limit |
+| **Full match** | Mostly 60 to 75 fps, 42 at the lowest (540p) | Not tested yet |
+
+The S25 FE's speeds come from a short session of about 2.5 minutes, on a phone that was still hot. The tablet was tested with a build from just before the first release.
+
+Tried another device? [Tell us how it went](https://github.com/CallMeBrado/Knockout-City-Android-App/issues), with its model and the frame rate you saw.
+
 ## What you need
 
 | | |
 | --- | --- |
 | **Device** | A fast 64-bit phone or tablet with Android 12 or newer. Made for recent high-end chips, such as the Snapdragon 8 series |
-| **Memory** | 12 GB is best. 8 GB is not tested with this version yet |
+| **Memory** | 12 GB is best. 8 GB works with lower textures on the one phone tested so far |
 | **Free space** | About 21 GB with lower textures, or 27 GB with full textures |
 | **Steam** | A free account and the Steam app on a phone. The game is [free on Steam](https://store.steampowered.com/app/2915930/) |
 | **Pirate Radio** | A free account, which you can make during setup. Not needed for private servers |
@@ -79,7 +95,7 @@ Tap the frame counter, or press **L3 and R3** together, to open the app's settin
 | **Quality** | 60 fps, with the sharpest picture |
 | **Cool** | 60 fps for long play, with less heat |
 
-On the Galaxy Tab S9+, the FPS preset with a 90 fps limit held 90 in the Hideout and mostly 60 to 75 in a full match. Long matches heat any device up, and the frame rate can drop with it.
+Speeds on real devices are under [tested devices](#tested-devices). Long matches heat any device up, and the frame rate can drop with it.
 
 ## Help
 
