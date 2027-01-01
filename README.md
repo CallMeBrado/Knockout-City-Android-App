@@ -87,7 +87,7 @@ Use Wi-Fi, and keep your device charging.
 
 ## Settings
 
-Tap the frame counter, or press **L3 and R3** together, to open the app's settings over the game. They hold the preset, a frame rate limit, the resolution, text size, camera speed, the frame counter and the anonymous logs.
+Tap the frame counter, or press **L3 and R3** together, to open the app's settings over the game. They hold the preset, a frame rate limit (30, 60, 90 or 120), the resolution, text size, camera speed, the frame counter and the anonymous logs. The game's own graphics options start low, with anti-aliasing off: change them in the game's settings.
 
 | Preset | Aims for |
 | --- | --- |
@@ -109,7 +109,7 @@ Speeds on real devices are under [tested devices](#tested-devices). Long matches
 
 ## Privacy
 
-- **Anonymous logs are on by default** and include pictures of the game. [TELEMETRY.md](TELEMETRY.md) lists everything they hold. To turn them off: app settings, *More settings*, *Anonymous logs, pictures*.
+- **Anonymous logs are on by default** and include pictures of the game. Logs, without pictures, start with the setup. [TELEMETRY.md](TELEMETRY.md) lists everything they hold. To turn them off: app settings, *More settings*, *Anonymous logs, pictures*.
 - Your Pirate Radio sign-in is saved only on your device. **Sign out** on the server list removes it.
 
 ## Credits
