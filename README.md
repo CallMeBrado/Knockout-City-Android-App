@@ -62,7 +62,7 @@ These are the app's own start screens, with example players and servers.
 
 Use Wi-Fi, and keep your device charging.
 
-1. **Get the game.** Pick lower or full textures. Lower textures run cooler. They come from the Internet Archive, and everything else comes from Steam.
+1. **Get the game.** Pick lower or full textures. Lower textures run cooler. They come from Google Drive, or from the Internet Archive if Drive doesn't answer. Everything else comes from Steam.
 2. **Sign in to Steam** by scanning the code with the scanner in the Steam app.
 3. **Wait while the game is made ready.** Your device gets warm. Keep the app open. If it stops, open the app again, and it goes on where it stopped.
 4. **Pick how it looks.** *Cool* is a good first choice.
