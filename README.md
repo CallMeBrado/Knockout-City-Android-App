@@ -1,0 +1,108 @@
+<div align="center">
+
+<img src="docs/images/icon.png" alt="" width="120">
+
+# Knockout City for Android
+
+**The PC version of Knockout City, running on Android phones and tablets, online on the community's servers.**
+
+![Platform](https://img.shields.io/badge/platform-Android%2012%2B-3EC98A?style=for-the-badge&logo=android&logoColor=white)
+![Status](https://img.shields.io/badge/status-experimental-FFC933?style=for-the-badge)
+
+[**Download**](https://github.com/CallMeBrado/Knockout-City-Android-App/releases) · [What you need](#what-you-need) · [Install](#install) · [First launch](#first-launch) · [Settings](#settings) · [Help](#help) · [Privacy](#privacy)
+
+</div>
+
+---
+
+> [!WARNING]
+> **This is an experimental release.** The whole route, from getting the game ready to a full online match, has been done on one tablet so far (Samsung Galaxy Tab S9+). Expect problems on other devices, and please [report them](https://github.com/CallMeBrado/Knockout-City-Android-App/issues).
+
+> [!IMPORTANT]
+> **Anonymous logs and small pictures of the game are sent to the maintainer, and this is on by default.** The pictures can show player names and chat. [What they hold, and how to turn them off](TELEMETRY.md).
+
+## How it works
+
+The app holds no part of the game. You get the game's files from Steam with your own account, and the app then turns your copy into one that runs on your device. That happens **once** and takes a while: 18 minutes on a Galaxy Tab S9+, and longer on slower devices. Most app updates don't need it again.
+
+- **Online play** on the community's [Pirate Radio](https://kocity.cc) servers, or on a private server
+- **Touch controls or a controller**
+- **Presets** for speed, for a sharper picture, or for long play without much heat
+- **Tells you about new versions** when it starts
+
+| Get the game | Download it |
+| :---: | :---: |
+| <img src="docs/images/get-the-game.png" alt="Choosing between full and lower textures"> | <img src="docs/images/download.png" alt="Steam sign-in with a QR code"> |
+| **Getting it ready, once** | **Pick how it looks** |
+| <img src="docs/images/getting-ready.png" alt="Progress while the game is made ready"> | <img src="docs/images/picture-choice.png" alt="FPS, Quality and Cool presets"> |
+| **Sign in to play online** | **Pick a server** |
+| <img src="docs/images/sign-in.png" alt="Sign-in with a QR code and six numbers"> | <img src="docs/images/servers.png" alt="List of servers"> |
+
+These are the app's own start screens, with example players and servers.
+
+## What you need
+
+| | |
+| --- | --- |
+| **Device** | A fast 64-bit phone or tablet with Android 12 or newer. Made for recent high-end chips, such as the Snapdragon 8 series |
+| **Memory** | 12 GB is best. 8 GB is not tested with this version yet |
+| **Free space** | About 21 GB with lower textures, or 27 GB with full textures |
+| **Steam** | A free account and the Steam app on a phone. The game is [free on Steam](https://store.steampowered.com/app/2915930/) |
+| **Pirate Radio** | A free account, which you can make during setup. Not needed for private servers |
+
+## Install
+
+1. On your device, download the `.apk` file from the [releases page](https://github.com/CallMeBrado/Knockout-City-Android-App/releases).
+2. Open it. Android asks whether your browser may install apps: allow it for this one.
+3. Open **Knockout City** and follow the steps below.
+
+**To update,** install the newer `.apk` over the old one. Don't uninstall the app first: that deletes the game's files, and you would have to download them again.
+
+## First launch
+
+Use Wi-Fi, and keep your device charging.
+
+1. **Get the game.** Pick lower or full textures. Lower textures run cooler. They come from the Internet Archive, and everything else comes from Steam.
+2. **Sign in to Steam** by scanning the code with the scanner in the Steam app.
+3. **Wait while the game is made ready.** Your device gets warm. Keep the app open. If it stops, open the app again, and it goes on where it stopped.
+4. **Pick how it looks.** *Cool* is a good first choice.
+5. **Sign in to Pirate Radio,** and enter the 6 numbers it shows.
+6. **Pick a server.** The first time, the game downloads its own update and restarts.
+
+## Settings
+
+Tap the frame counter, or press **L3 and R3** together, to open the app's settings over the game. They hold the preset, a frame rate limit, the resolution, text size, camera speed, the frame counter and the anonymous logs.
+
+| Preset | Aims for |
+| --- | --- |
+| **FPS** | Up to 120 fps, with a softer picture |
+| **Quality** | 60 fps, with the sharpest picture |
+| **Cool** | 60 fps for long play, with less heat |
+
+On the Galaxy Tab S9+, the FPS preset with a 90 fps limit held 90 in the Hideout and mostly 60 to 75 in a full match. Long matches heat any device up, and the frame rate can drop with it.
+
+## Help
+
+| What you see | What to do |
+| --- | --- |
+| The download stops | Open the app again. Finished parts are kept |
+| Steam refuses the game | Add it to your library from its [store page](https://store.steampowered.com/app/2915930/), then try again |
+| Part of the game couldn't be made ready | Close other apps, check the free space, and try again |
+| The game closes | Open it again. If it keeps happening, [open an issue](https://github.com/CallMeBrado/Knockout-City-Android-App/issues) with your device's model |
+| It gets slow after a while | Your device is hot. Pick *Cool*, or set a lower frame rate limit |
+
+## Privacy
+
+- **Anonymous logs are on by default** and include pictures of the game. [TELEMETRY.md](TELEMETRY.md) lists everything they hold. To turn them off: app settings, *More settings*, *Anonymous logs, pictures*.
+- Your Pirate Radio sign-in is saved only on your device. **Sign out** on the server list removes it.
+
+## Credits
+
+- **Velan Studios** made Knockout City and released the Private Server Edition.
+- **Pirate Radio / [kocity.cc](https://kocity.cc)** runs the community servers and accounts.
+- **[Recomp-Framework](https://github.com/NightSightProductions/Recomp-Framework)** is what this version is built on.
+- **LLVM, Capstone, Mesa's Turnip driver, libadrenotools, zlib and zstd** do much of the work inside. All licenses: [LICENSES.txt](LICENSES.txt).
+
+## Legal
+
+This is an unofficial fan project. It isn't affiliated with or endorsed by Velan Studios, Valve, Samsung or Pirate Radio. No game files are included: each player gets them with their own Steam account. Knockout City, its name and its artwork belong to Velan Studios. Rights holders can reach the maintainer by opening an issue.
