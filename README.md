@@ -42,17 +42,17 @@ These are the app's own start screens, with example players and servers.
 
 ## Tested devices
 
-| | Galaxy Tab S9+ | Galaxy S25 FE |
-| --- | --- | --- |
-| **Chip** | Snapdragon 8 Gen 2 | Exynos 2400 |
-| **Memory** | 12 GB | 8 GB |
-| **Textures** | Lower | Lower |
-| **Getting the game ready** | 18 minutes | 24 minutes |
-| **Hottest battery while getting ready** | 26 °C | 46 °C |
-| **Hideout** | Steady 90 fps (90 limit, 540p) | Steady 60 fps (60 limit, 900p), and 75 to 90 with a 90 limit |
-| **Full match** | Mostly 60 to 75 fps, 42 at the lowest (540p) | Not tested yet |
+| | Galaxy Tab S9+ | Galaxy S25 FE | Galaxy S25 |
+| --- | --- | --- | --- |
+| **Chip** | Snapdragon 8 Gen 2 | Exynos 2400 | Snapdragon 8 Elite |
+| **Memory** | 12 GB | 8 GB | 12 GB |
+| **Textures** | Lower | Lower | Lower |
+| **Getting the game ready** | 18 minutes | 24 minutes | 17 minutes |
+| **Hottest battery while getting ready** | 26 °C | 46 °C | 44 °C |
+| **Hideout** | Steady 90 fps (90 limit, 540p) | Steady 60 fps (60 limit, 900p), and 75 to 90 with a 90 limit | Mostly 100 to 120 fps (120 limit, 720p) |
+| **Full match** | Mostly 60 to 75 fps, 42 at the lowest (540p) | Not tested yet | Not tested yet |
 
-The S25 FE's speeds come from a short session of about 2.5 minutes, on a phone that was still hot. The tablet was tested with a build from just before the first release.
+The speeds of the S25 FE and the S25 come from short sessions of a few minutes at most, on phones that were still hot from getting the game ready. The tablet was tested with a build from just before the first release.
 
 Tried another device? [Tell us how it went](https://github.com/CallMeBrado/Knockout-City-Android-App/issues), with its model and the frame rate you saw.
 
