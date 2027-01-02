@@ -91,9 +91,9 @@ Tap the frame counter, or press **L3 and R3** together, to open the app's settin
 
 | Preset | Aims for |
 | --- | --- |
-| **FPS** | Up to 120 fps, with a softer picture |
-| **Quality** | 60 fps, with the sharpest picture |
-| **Cool** | 60 fps for long play, with less heat |
+| **FPS** | Up to 120 fps, with a softer picture (540p) |
+| **Quality** | 60 fps, starts at 720p, and you can raise the resolution |
+| **Cool** | 60 fps for long play, at 720p |
 
 Speeds on real devices are under [tested devices](#tested-devices). Long matches heat any device up, and the frame rate can drop with it.
 
