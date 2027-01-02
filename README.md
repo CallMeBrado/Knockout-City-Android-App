@@ -105,6 +105,7 @@ Speeds on real devices are under [tested devices](#tested-devices). Long matches
 | Steam refuses the game | Add it to your library from its [store page](https://store.steampowered.com/app/2915930/), then try again |
 | Part of the game couldn't be made ready | Close other apps, check the free space, and try again |
 | The game closes | Open it again. If it keeps happening, [open an issue](https://github.com/CallMeBrado/Knockout-City-Android-App/issues) with your device's model |
+| The screen stays black after picking a server | Your device's graphics chip may not work with the game yet. Mali chips, as in many MediaTek Dimensity phones, are untested. Wait a minute for a message, and [tell us](https://github.com/CallMeBrado/Knockout-City-Android-App/issues) what it says |
 | The game closes while it loads | Your device may have run out of memory. On the server list, pick *Picture*, then *Change the textures*, then *Lower textures* |
 | It gets slow after a while | Your device is hot. Pick *Cool*, or set a lower frame rate limit |
 
